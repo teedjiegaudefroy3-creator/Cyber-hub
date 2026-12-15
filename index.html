@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <title>Cyber Hub — License Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="nav">
+    <a class="brand" href="#"><span class="logo">CH</span><span>CYBER<span class="accent">HUB</span></span></a>
+    <a class="nav-link" href="#features">Fonctionnalités</a>
+    <a class="nav-button" href="#license">Vérifier une clé</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> LICENSE & MEMBER PORTAL</div>
+      <h1>WELCOME TO<br><span class="gradient">CYBER HUB</span></h1>
+      <p class="lead">Un espace centralisé pour gérer vos licences, vos accès et votre compte.</p>
+      <div class="actions"><a class="primary" href="#license">Vérifier ma licence <span>↗</span></a><a class="secondary" href="#features">Découvrir</a></div>
+      <div class="status"><span class="status-dot"></span> Portail en ligne <span class="separator">/</span> Système de licences</div>
+    </section>
+    <section id="features" class="features">
+      <article class="feature"><div class="icon">◇</div><h3>Licences sécurisées</h3><p>Vérification côté serveur et clés uniques générées aléatoirement.</p></article>
+      <article class="feature"><div class="icon">▦</div><h3>Gestion des accès</h3><p>Activez ou désactivez les licences depuis une interface administrateur.</p></article>
+      <article class="feature"><div class="icon">⌁</div><h3>API dédiée</h3><p>Connectez votre propre application à l'API de validation Cyber Hub.</p></article>
+    </section>
+    <section id="license" class="license-panel">
+      <div><div class="eyebrow">LICENSE CHECK</div><h2>Vérifier une licence</h2><p>Entrez votre clé pour vérifier son statut.</p></div>
+      <form id="check-form"><input id="license-key" autocomplete="off" placeholder="CH-XXXX..." required><button type="submit">Vérifier <span>→</span></button></form>
+      <p id="result" class="result" aria-live="polite"></p>
+    </section>
+    <footer><span class="brand small"><span class="logo">CH</span> CYBER<span class="accent">HUB</span></span><span>© <span id="year"></span> Cyber Hub. Tous droits réservés.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
